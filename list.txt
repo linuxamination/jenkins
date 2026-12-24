@@ -1,4 +1,3 @@
-pipelines/artifacts/stash_unstash_pipeline.groovy|Create A Pipeline stashing compiled binaries and unstashing on another agent
 pipelines/artifacts/fingerprint_builds_pipeline.groovy|Create A Pipeline fingerprinting artifacts to track upstream and downstream builds
 pipelines/triggers/scm_poll_pipeline.groovy|Create A Pipeline configured with periodic SCM polling triggers
 pipelines/triggers/cron_nightly_pipeline.groovy|Create A Pipeline scheduled via cron syntax for nightly builds
@@ -91,3 +90,4 @@ notifications/pagerduty/pagerduty_incident_pipeline.groovy|Create A Pipeline wit
 security/secrets/cyberark_credential_pipeline.groovy|Create A Pipeline integrating CyberArk Conjur secrets provider for dynamic credential retrieval
 security/signing/sigstore_sign_pipeline.groovy|Create A Pipeline signing container images and artifacts using Sigstore and Cosign
 security/secrets/azure_key_vault_pipeline.groovy|Create A Pipeline injecting secrets from Azure Key Vault into deployment stages
+notifications/slack/slack_build_status_pipeline.groovy|Create A Pipeline sending rich Slack notifications based on build status
