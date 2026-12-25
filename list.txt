@@ -1,4 +1,3 @@
-pipelines/artifacts/fingerprint_builds_pipeline.groovy|Create A Pipeline fingerprinting artifacts to track upstream and downstream builds
 pipelines/triggers/scm_poll_pipeline.groovy|Create A Pipeline configured with periodic SCM polling triggers
 pipelines/triggers/cron_nightly_pipeline.groovy|Create A Pipeline scheduled via cron syntax for nightly builds
 pipelines/triggers/upstream_job_pipeline.groovy|Create A Pipeline triggered automatically after an upstream job succeeds
@@ -91,3 +90,4 @@ security/secrets/cyberark_credential_pipeline.groovy|Create A Pipeline integrati
 security/signing/sigstore_sign_pipeline.groovy|Create A Pipeline signing container images and artifacts using Sigstore and Cosign
 security/secrets/azure_key_vault_pipeline.groovy|Create A Pipeline injecting secrets from Azure Key Vault into deployment stages
 notifications/slack/slack_build_status_pipeline.groovy|Create A Pipeline sending rich Slack notifications based on build status
+security/secrets/aws_secrets_manager_pipeline.groovy|Create A Pipeline retrieving runtime database credentials securely from AWS Secrets Manager
