@@ -1,4 +1,3 @@
-java/maven/maven_settings_pipeline.groovy|Create A Maven pipeline using a custom settings.xml config file provider
 java/gradle/gradle_build_pipeline.groovy|Create A Gradle pipeline building and testing a JVM application
 java/gradle/gradle_cache_pipeline.groovy|Create A Gradle pipeline preserving dependency caches across builds
 nodejs/npm/npm_ci_test_pipeline.groovy|Create A Node.js pipeline installing dependencies with npm ci and running tests
@@ -91,3 +90,4 @@ security/secrets/bitwarden_secret_pipeline.groovy|Create A Pipeline retrieving d
 security/secrets/google_secret_manager_pipeline.groovy|Create A Pipeline retrieving and injecting secrets from Google Secret Manager into environment variables
 terraform/modules/terraform_module_test_pipeline.groovy|Create A Terraform module validation and integration test pipeline using terratest
 security/secrets/doppler_secret_pipeline.groovy|Create A Jenkins pipeline integrating Doppler secrets management for dynamic environment injection
+security/secrets/cyberark_conjur_secret_pipeline.groovy|Create A Jenkins declarative pipeline to retrieve and inject CyberArk Conjur secrets into environment variables
